@@ -326,23 +326,23 @@
 
       <!-- Quick Navigation (Dunkle Schrift für hohen Kontrast) -->
       <nav class="hidden md:flex items-center gap-7 lg:gap-8 text-base lg:text-[17px] font-semibold text-charcoal">
-        <a href="#ablauf" class="hover:text-darkMoss transition-colors py-1">Ablauf &amp; Kasse</a>
-        <a href="#anreise" class="hover:text-darkMoss transition-colors py-1">Praxis Fritzens</a>
-        <a href="#hausbesuche" class="hover:text-darkMoss transition-colors py-1">Hausbesuche</a>
-        <a href="#kontakt" class="px-6 py-2 rounded-full bg-white text-darkMoss text-sm uppercase tracking-wider font-semibold hover:bg-white/90 shadow-sm transition-all">
+        <a href="#ablauf" class="hover:text-white transition-colors py-1">Ablauf &amp; Kasse</a>
+        <a href="#anreise" class="hover:text-white transition-colors py-1">Praxis Fritzens</a>
+        <a href="#hausbesuche" class="hover:text-white transition-colors py-1">Hausbesuche</a>
+        <a href="#kontakt" class="px-6 py-2 rounded-full bg-white text-[#4D5D46] hover:bg-[#4D5D46] hover:text-white text-sm uppercase tracking-wider font-bold shadow-sm hover:shadow-md transition-all duration-200">
           Termin anfragen
         </a>
       </nav>
 
       <!-- Mobile Button -->
-      <a href="#kontakt" class="md:hidden px-4 py-1.5 rounded-full bg-white text-darkMoss text-sm font-semibold shadow-sm">
+      <a href="#kontakt" class="md:hidden px-4 py-1.5 rounded-full bg-white text-[#4D5D46] hover:bg-[#4D5D46] hover:text-white text-sm font-bold shadow-sm transition-all duration-200">
         Termin anfragen
       </a>
     </div>
   </header>
 
   <!-- ==================== FULLSCREEN HERO SLIDER (EXAKT BILDSCHIRMHÖHE 100dvh) ==================== -->
-  <section class="relative w-full h-[100dvh] overflow-hidden bg-darkMoss select-none" style="height: 100vh; height: 100dvh;">
+  <section class="relative w-full h-[100dvh] overflow-hidden bg-headerSage select-none" style="height: 100vh; height: 100dvh;">
     <div id="heroSlider" class="relative w-full h-full group">
       
       <!-- Slide 1: Close-up Cervical Spine & Neck Mobilization (An 1. Stelle) -->
@@ -478,12 +478,12 @@
   </section>
 
   <!-- ==================== FULLSCREEN PROFILE & CONTACT SECTION ==================== -->
-  <section id="profil" class="w-full bg-darkMoss text-white overflow-hidden">
+  <section id="profil" class="w-full bg-headerSage text-white overflow-hidden">
     <div class="w-full grid grid-cols-1 lg:grid-cols-12 items-stretch min-h-[480px] lg:min-h-[560px]">
       
       <!-- Left: Portrait Monia Berger (Diagonaler Rahmen: links oben hell, rechts unten Hintergrundfarbe) -->
       <div class="lg:col-span-5 flex items-center justify-center p-6 sm:p-8 lg:p-10 xl:p-12">
-        <div class="w-full max-w-lg overflow-hidden rounded-none p-[6px] bg-gradient-to-br from-[#9BAA93] via-[#8B9A83] to-[#7D8B75]">
+        <div class="w-full max-w-lg overflow-hidden rounded-2xl shadow-xl">
           <picture>
             <source srcset="images/monia-berger.webp" type="image/webp">
             <img 
@@ -508,29 +508,29 @@
           </h2>
         </div>
 
-        <div class="space-y-3 max-w-2xl text-white/90 font-light leading-relaxed text-base sm:text-lg">
+        <div class="space-y-3 max-w-2xl text-white/95 font-light leading-relaxed text-base sm:text-lg">
           <p>
             Bewegung bedeutet für mich Lebensqualität. Seit 2015 begleite ich Menschen als Physiotherapeutin dabei, nach Schmerzen, Beschwerden oder Operationen wieder zu einer gesunden und natürlichen Bewegung zurückzufinden.
           </p>
-          <p class="text-white font-normal">
+          <p class="text-white font-medium">
             Persönlich, individuell und mit ausreichend Zeit.
           </p>
         </div>
 
         <!-- Direct Contact Triggers (Telefon, WhatsApp, E-Mail) -->
         <div class="pt-2 flex flex-wrap gap-3">
-          <a href="tel:+436604054510" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-darkMoss text-xs sm:text-sm uppercase tracking-wider font-semibold hover:bg-white/90 shadow-sm transition-all">
-            <i data-lucide="phone" class="w-4 h-4"></i>
+          <a href="tel:+436604054510" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-[#4D5D46] hover:bg-[#4D5D46] hover:text-white text-xs sm:text-sm uppercase tracking-wider font-bold shadow-sm hover:shadow-md transition-all duration-200 group">
+            <i data-lucide="phone" class="w-4 h-4 text-[#4D5D46] group-hover:text-white transition-colors"></i>
             <span>+43 660 4054510</span>
           </a>
-          <a href="https://wa.me/436604054510?text=Hallo%20Monia,%20ich%20m%C3%B6chte%20gerne%20einen%20Physiotherapie-Termin%20anfragen." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-headerSage/25 border border-headerSage/50 text-white text-xs sm:text-sm uppercase tracking-wider font-medium hover:bg-headerSage/40 transition-all">
+          <a href="https://wa.me/436604054510?text=Hallo%20Monia,%20ich%20m%C3%B6chte%20gerne%20einen%20Physiotherapie-Termin%20anfragen." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white/20 hover:bg-white/30 text-white border border-white/40 text-xs sm:text-sm uppercase tracking-wider font-semibold shadow-sm transition-all">
             <svg class="w-4 h-4 text-white shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
               <path d="M12.01 2c-5.49 0-9.95 4.46-9.95 9.95 0 1.77.47 3.49 1.35 5.01L2 22l5.18-1.36a9.9 9.9 0 0 0 4.83 1.25c5.49 0 9.95-4.46 9.95-9.95A9.95 9.95 0 0 0 12.01 2zm5.79 14.13c-.24.68-1.4 1.3-1.94 1.38-.51.08-1.15.11-3.69-.94-3.25-1.34-5.32-4.66-5.48-4.87-.16-.22-1.31-1.74-1.31-3.32 0-1.58.83-2.36 1.12-2.68.29-.32.64-.4.85-.4.22 0 .43 0 .62.01.2.01.46-.07.72.55.27.65.92 2.24 1 2.4.08.16.14.35.03.57-.11.21-.16.35-.32.54-.16.19-.34.42-.48.56-.16.16-.33.34-.14.66.19.32.84 1.79 2.06 2.88 1.58 1.41 2.91 1.84 3.32 2.05.42.21.66.18.91-.1.25-.28 1.05-1.22 1.33-1.64.28-.42.56-.35.94-.21.38.14 2.41 1.13 2.82 1.34.42.21.69.31.79.48.1.18.1.99-.14 1.67z"/>
             </svg>
             <span>WhatsApp</span>
           </a>
-          <a href="mailto:monia@physioberger.at?subject=Terminanfrage%20Physiotherapie" class="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-white/30 text-white text-xs sm:text-sm uppercase tracking-wider font-medium hover:bg-white/10 transition-all">
-            <i data-lucide="mail" class="w-4 h-4"></i>
+          <a href="mailto:monia@physioberger.at?subject=Terminanfrage%20Physiotherapie" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white/20 hover:bg-white/30 text-white border border-white/40 text-xs sm:text-sm uppercase tracking-wider font-semibold shadow-sm transition-all">
+            <i data-lucide="mail" class="w-4 h-4 text-white"></i>
             <span>E-Mail</span>
           </a>
         </div>
@@ -541,7 +541,7 @@
   </section>
 
   <!-- ==================== MAIN CONTENT: 3 PRAXISINFOS (PARALLAX-HINTERGRUND MIT SANFTEM SALBEI-OVERLAY) ==================== -->
-  <section class="relative w-full py-16 sm:py-28 overflow-hidden bg-fixed bg-cover bg-center border-b-4 border-darkMoss" style="background-image: url('images/praxis-detail-bg.jpg');">
+  <section class="relative w-full py-16 sm:py-28 overflow-hidden bg-fixed bg-cover bg-center border-b-4 border-headerSage" style="background-image: url('images/praxis-detail-bg.jpg');">
     <!-- Sanftes Farboverlay im hellen Salbeigrün (#F2F5EF) mit erhöhter Transparenz -->
     <div class="absolute inset-0 backdrop-blur-[0.5px]" style="background-color: rgba(242, 245, 239, 0.60);"></div>
 
@@ -658,61 +658,61 @@
   </section>
 
   <!-- ==================== STANDORT & ANREISE SECTION (SPLIT-LAYOUT WIE ÜBER MICH) ==================== -->
-  <section id="anreise" class="w-full bg-darkMoss text-white overflow-hidden relative z-0 isolate">
+  <section id="anreise" class="w-full bg-headerSage text-white overflow-hidden relative z-0 isolate">
     <div class="w-full grid grid-cols-1 lg:grid-cols-12 items-stretch min-h-[480px] lg:min-h-[560px]">
       
       <!-- Links: Text & Informationen -->
       <div class="lg:col-span-6 px-6 py-12 sm:px-10 sm:py-16 lg:px-12 xl:px-16 flex flex-col justify-center space-y-6">
         
         <div class="space-y-3">
-          <div class="flex items-center gap-2 text-headerSage">
-            <i data-lucide="map-pin" class="w-4 h-4 text-headerSage"></i>
-            <span class="text-xs sm:text-[13px] uppercase tracking-wider font-semibold text-white/80">Standort &amp; Anreise</span>
+          <div class="flex items-center gap-2 text-white">
+            <i data-lucide="map-pin" class="w-4 h-4 text-white"></i>
+            <span class="text-xs sm:text-[13px] uppercase tracking-wider font-semibold text-white/90">Standort &amp; Anreise</span>
           </div>
           
           <h2 class="text-3xl sm:text-4xl lg:text-5xl font-normal text-white tracking-tight leading-tight">
             Praxis Fritzens
           </h2>
           
-          <p class="text-[15px] sm:text-base text-white/85 leading-relaxed font-light">
+          <p class="text-[15px] sm:text-base text-white/90 leading-relaxed font-light">
             Die Praxis am <strong class="text-white font-medium">Bichlweg 17b, 6122 Fritzens</strong> liegt in ruhiger, angenehmer Lage. Kostenfreie Parkmöglichkeiten finden Sie direkt vor Ort – sowie eine bequeme Anbindung mit nur ca. 5 Minuten Gehweg zur S-Bahn Station Fritzens-Wattens.
           </p>
         </div>
 
         <!-- Kompakte S-Bahn Fahrzeiten (Passend zum dunklen Hintergrund) -->
-        <div class="bg-black/20 border border-white/15 p-4 sm:p-5 rounded-2xl space-y-3 text-sm backdrop-blur-xs">
-          <div class="text-xs sm:text-[13px] uppercase tracking-wider font-semibold text-white/80 pb-1.5 border-b border-white/10 flex items-center justify-between">
+        <div class="bg-black/15 border border-white/20 p-4 sm:p-5 rounded-2xl space-y-3 text-sm backdrop-blur-xs text-white shadow-xs">
+          <div class="text-xs sm:text-[13px] uppercase tracking-wider font-semibold text-white/90 pb-1.5 border-b border-white/15 flex items-center justify-between">
             <span>S-Bahn Fahrzeiten</span>
-            <span class="text-headerSage font-bold">Linie S4</span>
+            <span class="text-white font-bold">Linie S4</span>
           </div>
           <div class="grid grid-cols-3 gap-2 text-center pt-0.5">
-            <div class="p-2.5 rounded-xl bg-white/10 border border-white/10">
-              <span class="block text-xs text-white/70">Hall i. T.</span>
+            <div class="p-2.5 rounded-xl bg-white/15 border border-white/15">
+              <span class="block text-xs text-white/80">Hall i. T.</span>
               <span class="font-bold text-white text-sm sm:text-[15px]">ca. 8 Min.</span>
             </div>
-            <div class="p-2.5 rounded-xl bg-white/10 border border-white/10">
-              <span class="block text-xs text-white/70">Schwaz</span>
+            <div class="p-2.5 rounded-xl bg-white/15 border border-white/15">
+              <span class="block text-xs text-white/80">Schwaz</span>
               <span class="font-bold text-white text-sm sm:text-[15px]">ca. 10 Min.</span>
             </div>
-            <div class="p-2.5 rounded-xl bg-white/10 border border-white/10">
-              <span class="block text-xs text-white/70">Innsbruck</span>
+            <div class="p-2.5 rounded-xl bg-white/15 border border-white/15">
+              <span class="block text-xs text-white/80">Innsbruck</span>
               <span class="font-bold text-white text-sm sm:text-[15px]">ca. 16 Min.</span>
             </div>
           </div>
-          <div class="flex items-center justify-between pt-1 text-white/80 text-xs sm:text-[13px]">
-            <span class="flex items-center gap-1.5"><i data-lucide="footprints" class="w-4 h-4 text-headerSage"></i> Gehweg ab Bahnhof Fritzens-Wattens:</span>
+          <div class="flex items-center justify-between pt-1 text-white/90 text-xs sm:text-[13px]">
+            <span class="flex items-center gap-1.5"><i data-lucide="footprints" class="w-4 h-4 text-white"></i> Gehweg ab Bahnhof Fritzens-Wattens:</span>
             <span class="font-semibold text-white">ca. 5 Minuten</span>
           </div>
         </div>
 
         <!-- Buttons Links und Rechts -->
         <div class="pt-1 grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <a href="https://www.google.com/maps/dir/?api=1&destination=Bichlweg+17b,+6122+Fritzens" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-white text-darkMoss hover:bg-white/90 text-xs sm:text-sm font-semibold shadow-sm transition-all group cursor-pointer text-center" title="Route in Google Maps planen">
-            <i data-lucide="map" class="w-4 h-4 text-darkMoss shrink-0"></i>
+          <a href="https://www.google.com/maps/dir/?api=1&destination=Bichlweg+17b,+6122+Fritzens" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-white text-[#4D5D46] hover:bg-[#4D5D46] hover:text-white text-xs sm:text-sm font-bold shadow-sm hover:shadow-md transition-all duration-200 group cursor-pointer text-center" title="Route in Google Maps planen">
+            <i data-lucide="map" class="w-4 h-4 text-[#4D5D46] group-hover:text-white transition-colors shrink-0"></i>
             <span>Google Maps</span>
             <i data-lucide="external-link" class="w-3.5 h-3.5 opacity-70 shrink-0"></i>
           </a>
-          <a href="https://fahrplan.oebb.at/bin/query.exe/dn?REQ0JourneyStopsZ0A=1&REQ0JourneyStopsZ0G=Fritzens-Wattens" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-headerSage/25 hover:bg-headerSage/40 text-white border border-headerSage/50 text-xs sm:text-sm font-medium transition-all group cursor-pointer text-center" title="ÖBB Website mit vorausgewählter Haltestelle Fritzens-Wattens">
+          <a href="https://fahrplan.oebb.at/bin/query.exe/dn?REQ0JourneyStopsZ0A=1&REQ0JourneyStopsZ0G=Fritzens-Wattens" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-white/20 hover:bg-white/30 text-white border border-white/40 text-xs sm:text-sm font-semibold shadow-sm transition-all group cursor-pointer text-center" title="ÖBB Website mit vorausgewählter Haltestelle Fritzens-Wattens">
             <i data-lucide="train" class="w-4 h-4 text-white shrink-0"></i>
             <span>ÖBB Fahrplan</span>
             <i data-lucide="external-link" class="w-3.5 h-3.5 opacity-70 shrink-0"></i>
@@ -723,7 +723,7 @@
 
       <!-- Rechts: Interaktive Karte (Diagonaler Rahmen: links oben Hintergrundfarbe, rechts unten hell) -->
       <div class="lg:col-span-6 flex items-center justify-center p-6 sm:p-8 lg:p-10 xl:p-12">
-        <div class="relative z-0 isolate w-full max-w-xl lg:max-w-[600px] h-[380px] sm:h-[440px] lg:h-auto lg:aspect-[1215/891] overflow-hidden rounded-none p-[6px] bg-gradient-to-br from-[#7D8B75] via-[#8B9A83] to-[#9BAA93]">
+        <div class="relative z-0 isolate w-full max-w-xl lg:max-w-[600px] h-[380px] sm:h-[440px] lg:h-auto lg:aspect-[1215/891] overflow-hidden rounded-2xl shadow-xl">
           <div id="interactiveMap" class="w-full h-full"></div>
         </div>
       </div>
@@ -1442,7 +1442,7 @@
         <div class="flex flex-col items-center select-none group cursor-pointer" style="width: 250px;">
           <!-- Puls-Effekt & Großes Medaillon (Dunkler Hintergrund mit kräftigem, weißem Logo) -->
           <div class="relative flex items-center justify-center">
-            <div class="absolute -inset-1.5 rounded-full bg-[#7D8B75]/30 animate-ping"></div>
+            <div class="absolute -inset-1.5 rounded-full bg-[#7D8B75]/35 animate-ping"></div>
             <div class="relative w-[56px] h-[56px] rounded-full bg-[#7D8B75] shadow-2xl border-2 border-white ring-4 ring-[#7D8B75]/30 flex items-center justify-center p-1.5 group-hover:scale-110 transition-transform">
               <svg style="width: 36px; height: 36px;" class="text-white" viewBox="240 195 544 415" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M 318 413 A 194 194 0 1 1 704 413" />
@@ -1522,7 +1522,7 @@
         [47.30348, 11.58945], // Bichlweg zur Praxis
         [47.30356, 11.58972]  // Eingang Physiotherapie Monia Berger (Bichlweg 17b)
       ], {
-        color: '#7D8B75',
+        color: '#5A6753',
         weight: 3.5,
         opacity: 0.9,
         dashArray: '5, 7',

@@ -11,3 +11,7 @@ desktop.ini
 .vscode/
 .idea/
 *.sublime-*
+
+# Local / Print
+visitenkarten/
+

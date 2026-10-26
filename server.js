@@ -19,6 +19,7 @@ const MIME_TYPES = {
   '.webp': 'image/webp',
   '.svg': 'image/svg+xml',
   '.ico': 'image/x-icon',
+  '.pdf': 'application/pdf',
   '.xml': 'application/xml; charset=utf-8',
   '.txt': 'text/plain; charset=utf-8'
 };
@@ -44,12 +45,9 @@ const server = http.createServer((req, res) => {
     return;
   }
 
-  const ext = path.extname(filePath).toLowerCase();
-  const contentType = MIME_TYPES[ext] || 'application/octet-stream';
-
-  fs.readFile(filePath, (err, content) => {
-    if (err) {
-      if (err.code === 'ENOENT') {
+  fs.stat(filePath, (statErr, stats) => {
+    if (statErr) {
+      if (statErr.code === 'ENOENT') {
         fs.readFile(path.join(PUBLIC_DIR, 'index.html'), (err2, fallback) => {
           if (err2) {
             res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });
@@ -60,12 +58,44 @@ const server = http.createServer((req, res) => {
         });
       } else {
         res.writeHead(500, { 'Content-Type': 'text/plain; charset=utf-8' });
-        res.end(`Server Error: ${err.code}`);
+        res.end(`Server Error: ${statErr.code}`);
       }
-    } else {
-      const isStaticAsset = ext !== '.html' && ext !== '.xml' && ext !== '.txt';
-      sendResponse(req, res, 200, contentType, content, isStaticAsset);
+      return;
     }
+
+    // Wenn es ein Ordner ist, ggf. Redirect auf trailing slash, dann index.html ausliefern
+    if (stats.isDirectory()) {
+      if (!req.url.endsWith('/') && !req.url.includes('?')) {
+        res.writeHead(301, { 'Location': req.url + '/' });
+        res.end();
+        return;
+      }
+      filePath = path.join(filePath, 'index.html');
+    }
+
+    const ext = path.extname(filePath).toLowerCase();
+    const contentType = MIME_TYPES[ext] || 'application/octet-stream';
+
+    fs.readFile(filePath, (err, content) => {
+      if (err) {
+        if (err.code === 'ENOENT') {
+          fs.readFile(path.join(PUBLIC_DIR, 'index.html'), (err2, fallback) => {
+            if (err2) {
+              res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });
+              res.end('404 Not Found');
+            } else {
+              sendResponse(req, res, 200, 'text/html; charset=utf-8', fallback, false);
+            }
+          });
+        } else {
+          res.writeHead(500, { 'Content-Type': 'text/plain; charset=utf-8' });
+          res.end(`Server Error: ${err.code}`);
+        }
+      } else {
+        const isStaticAsset = ext !== '.html' && ext !== '.xml' && ext !== '.txt';
+        sendResponse(req, res, 200, contentType, content, isStaticAsset);
+      }
+    });
   });
 });
 
@@ -82,7 +112,11 @@ function sendResponse(req, res, status, contentType, content, isStaticAsset) {
     'Permissions-Policy': 'camera=(), microphone=(), geolocation=()'
   };
 
-  if (isStaticAsset) {
+  if (req.url.includes('visitenkarten')) {
+    headers['Cache-Control'] = 'no-cache, no-store, must-revalidate';
+    headers['Pragma'] = 'no-cache';
+    headers['Expires'] = '0';
+  } else if (isStaticAsset) {
     headers['Cache-Control'] = 'public, max-age=31536000, immutable';
   } else {
     headers['Cache-Control'] = 'public, max-age=0, must-revalidate';
