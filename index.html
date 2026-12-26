@@ -26,8 +26,9 @@
   <meta property="og:title" content="Physiotherapie Monia Berger | Praxis Fritzens &amp; Mobile Hausbesuche Tirol">
   <meta property="og:description" content="Ganzheitliche Physiotherapie in Fritzens, Wattens &amp; Hausbesuche (Hall, Schwaz &amp; Umgebung). Wahltherapie aller Kassen.">
   <meta property="og:image" content="https://physioberger.at/images/monia-berger.jpeg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="857">
+  <meta property="og:image:width" content="1215">
+  <meta property="og:image:height" content="891">
+  <meta property="og:image:alt" content="Monia Berger – Physiotherapeutin in Fritzens, Tirol">
   <meta property="og:url" content="https://physioberger.at/">
   
   <!-- Twitter Card Tags -->
@@ -35,8 +36,12 @@
   <meta name="twitter:title" content="Physiotherapie Monia Berger | Praxis Fritzens &amp; Mobile Hausbesuche Tirol">
   <meta name="twitter:description" content="Ganzheitliche Physiotherapie in Fritzens, Wattens sowie mobile Hausbesuche in Tirol. Wahltherapeutin aller Kassen.">
   <meta name="twitter:image" content="https://physioberger.at/images/monia-berger.jpeg">
+  <meta name="twitter:image:alt" content="Monia Berger – Physiotherapeutin in Fritzens, Tirol">
 
   <link rel="canonical" href="https://physioberger.at/">
+  <link rel="alternate" hreflang="de-AT" href="https://physioberger.at/">
+  <link rel="alternate" hreflang="x-default" href="https://physioberger.at/">
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://physioberger.at/llms.txt">
   
   <!-- Favicon, App Icons & PWA Manifest -->
   <link rel="icon" type="image/svg+xml" href="images/logo-mountain-pulse.svg">
@@ -107,6 +112,7 @@
       font-size: clamp(1.85rem, 5.5vw, 69px);
       line-height: 1.25;
     }
+    summary::-webkit-details-marker { display: none; }
     .clean-card-shadow {
       box-shadow: 0 4px 20px -4px rgba(77, 88, 71, 0.06);
     }
@@ -136,11 +142,42 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": ["Physiotherapist", "MedicalBusiness", "HealthAndBeautyBusiness"],
+        "@type": "WebSite",
+        "@id": "https://physioberger.at/#website",
+        "url": "https://physioberger.at/",
+        "name": "Physiotherapie Monia Berger",
+        "inLanguage": "de-AT",
+        "publisher": {
+          "@id": "https://physioberger.at/#business"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://physioberger.at/#webpage",
+        "url": "https://physioberger.at/",
+        "name": "Physiotherapie Monia Berger | Praxis Fritzens & Mobile Hausbesuche Tirol",
+        "description": "Ganzheitliche Physiotherapie in Fritzens & Wattens sowie mobile Hausbesuche (Hall in Tirol, Schwaz & Umgebung). Wahltherapeutin aller Kassen.",
+        "inLanguage": "de-AT",
+        "isPartOf": {
+          "@id": "https://physioberger.at/#website"
+        },
+        "about": {
+          "@id": "https://physioberger.at/#business"
+        },
+        "mainEntity": {
+          "@id": "https://physioberger.at/#business"
+        }
+      },
+      {
+        "@type": [
+          "Physiotherapist",
+          "MedicalBusiness",
+          "HealthAndBeautyBusiness"
+        ],
         "@id": "https://physioberger.at/#business",
         "name": "Physiotherapie Monia Berger",
         "alternateName": "Monia Berger Physiotherapie",
-        "url": "https://physioberger.at",
+        "url": "https://physioberger.at/",
         "logo": "https://physioberger.at/images/logo-brand.jpg",
         "image": [
           "https://physioberger.at/images/monia-berger.jpeg",
@@ -155,17 +192,46 @@
         ],
         "founder": {
           "@type": "Person",
+          "@id": "https://physioberger.at/#monia-berger",
           "name": "Monia Berger",
-          "jobTitle": "Physiotherapeutin",
-          "image": "https://physioberger.at/images/monia-berger.jpeg"
+          "jobTitle": "Physiotherapeutin (Wahltherapeutin aller Kassen)",
+          "image": "https://physioberger.at/images/monia-berger.jpeg",
+          "knowsAbout": [
+            "Physiotherapie",
+            "Manuelle Therapie",
+            "Gelenksmobilisation",
+            "Wirbelsäulentherapie",
+            "Orthopädische Rehabilitation",
+            "Schmerztherapie",
+            "Mobile Physiotherapie und Hausbesuche"
+          ],
+          "worksFor": {
+            "@id": "https://physioberger.at/#business"
+          }
         },
-        "description": "Ganzheitliche Physiotherapie & mobile Hausbesuche in Fritzens, Wattens, Hall in Tirol, Schwaz und Umgebung. Wahltherapeutin aller Kassen. Behandlung von orthopädischen Beschwerden, Schmerzen und Rehabilitation.",
+        "description": "Ganzheitliche Physiotherapie & mobile Hausbesuche in Fritzens, Wattens, Hall in Tirol, Schwaz und Umgebung. Wahltherapeutin aller Kassen (ÖGK, BVAEB, SVS) seit 2015. Behandlung von orthopädischen Beschwerden, Schmerzen und Rehabilitation nach Operationen oder Verletzungen.",
         "telephone": "+436604054510",
         "email": "monia@physioberger.at",
         "priceRange": "€€",
         "currenciesAccepted": "EUR",
         "paymentAccepted": "Barzahlung, Überweisung",
+        "knowsLanguage": [
+          "de"
+        ],
+        "isAcceptingNewPatients": true,
         "medicalSpecialty": "Physiotherapy",
+        "amenityFeature": [
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Kostenlose Parkplätze direkt vor der Praxis",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "S-Bahn-Anbindung Fritzens-Wattens (ca. 5 Gehminuten)",
+            "value": true
+          }
+        ],
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "Bichlweg 17b",
@@ -180,19 +246,49 @@
           "longitude": 11.58972
         },
         "areaServed": [
-          { "@type": "AdministrativeArea", "name": "Fritzens" },
-          { "@type": "AdministrativeArea", "name": "Wattens" },
-          { "@type": "AdministrativeArea", "name": "Volders" },
-          { "@type": "AdministrativeArea", "name": "Baumkirchen" },
-          { "@type": "AdministrativeArea", "name": "Hall in Tirol" },
-          { "@type": "AdministrativeArea", "name": "Schwaz" },
-          { "@type": "AdministrativeArea", "name": "Innsbruck-Land" },
-          { "@type": "AdministrativeArea", "name": "Tirol" }
+          {
+            "@type": "AdministrativeArea",
+            "name": "Fritzens"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Wattens"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Volders"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Baumkirchen"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Hall in Tirol"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Schwaz"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Innsbruck-Land"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Tirol"
+          }
         ],
         "openingHoursSpecification": [
           {
             "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
             "description": "Termine nach telefonischer Vereinbarung"
           }
         ],
@@ -204,28 +300,32 @@
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "Physiotherapie & Befundung"
+                "name": "Physiotherapie & Befundung",
+                "description": "Individuelle physiotherapeutische Erstbefundung und ganzheitliche Behandlung bei akuten und chronischen Beschwerden."
               }
             },
             {
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "Manuelle Therapie & Gelenksmobilisation"
+                "name": "Manuelle Therapie & Gelenksmobilisation",
+                "description": "Gezielte Mobilisation von Hals-, Brust- und Lendenwirbelsäule sowie peripheren Gelenken zur Schmerzlinderung und Beweglichkeitsverbesserung."
               }
             },
             {
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "Mobile Hausbesuche in Tirol"
+                "name": "Mobile Hausbesuche in Tirol",
+                "description": "Physiotherapie direkt zu Hause in Fritzens, Wattens, Volders, Baumkirchen, Hall in Tirol, Schwaz und Umgebung."
               }
             },
             {
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "Rehabilitation nach Verletzungen & Operationen"
+                "name": "Rehabilitation nach Verletzungen & Operationen",
+                "description": "Strukturierter Wiederaufbau von Kraft, Stabilität und natürlicher Bewegung nach Unfällen, Operationen oder Gelenksersatz."
               }
             }
           ]
@@ -240,7 +340,7 @@
             "name": "Brauche ich für die Physiotherapie eine ärztliche Verordnung?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Ja, für eine physiotherapeutische Behandlung benötigen Sie eine Verordnung (Überweisung) von Ihrer Hausärztin, Ihrem Hausarzt oder einer Fachärztin bzw. einem Facharzt. Bei rein präventiven Einheiten ist keine ärztliche Verordnung erforderlich."
+              "text": "Ja, für eine physiotherapeutische Behandlung benötigen Sie eine Verordnung (Überweisung) von Ihrer Hausärztin, Ihrem Hausarzt oder einer Fachärztin bzw. einem Facharzt."
             }
           },
           {
@@ -253,7 +353,15 @@
           },
           {
             "@type": "Question",
-            "name": "Bietet Monia Berger auch mobile Hausbesuche in Tirol an?",
+            "name": "Welche Beschwerden werden in der Praxis behandelt?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Behandelt werden unter anderem Gelenksbeschwerden, Bewegungseinschränkungen und Haltungsbeschwerden sowie die Rehabilitation nach Verletzungen – jeweils individuell auf Sie abgestimmt, in der Praxis in Fritzens oder beim Hausbesuch."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Sind auch mobile Hausbesuche in Tirol möglich?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Ja, mobile Hausbesuche sind in Fritzens, Wattens, Volders, Baumkirchen, Hall in Tirol, Schwaz und naher Umgebung möglich. Bitte achten Sie darauf, dass der Hausbesuch auf Ihrer ärztlichen Verordnung vermerkt ist."
@@ -300,6 +408,12 @@
           {
             "@type": "ListItem",
             "position": 5,
+            "name": "Häufige Fragen",
+            "item": "https://physioberger.at/#faq"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
             "name": "Termin anfragen",
             "item": "https://physioberger.at/#kontakt"
           }
@@ -341,6 +455,7 @@
     </div>
   </header>
 
+  <main id="main-content">
   <!-- ==================== FULLSCREEN HERO SLIDER (EXAKT BILDSCHIRMHÖHE 100dvh) ==================== -->
   <section class="relative w-full h-[100dvh] overflow-hidden bg-headerSage select-none" style="height: 100vh; height: 100dvh;">
     <div id="heroSlider" class="relative w-full h-full group">
@@ -830,6 +945,71 @@
 
     </div>
   </section>
+
+  <!-- ==================== HÄUFIGE FRAGEN (FAQ FÜR PATIENT:INNEN, SEO & GEO) ==================== -->
+  <section id="faq" class="w-full bg-white py-16 sm:py-24 border-t border-borderMuted/70">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 space-y-8">
+      <div class="text-center space-y-1.5">
+        <span class="text-xs sm:text-[13px] uppercase tracking-widest text-mutedText font-semibold block">Wissenswertes</span>
+        <h2 class="text-3xl sm:text-4xl text-charcoal font-normal tracking-tight">
+          Häufige Fragen
+        </h2>
+      </div>
+
+      <div class="space-y-3">
+        <details class="group rounded-2xl border border-borderMuted bg-cardBg/70 hover:bg-cardBg transition-colors" open>
+          <summary class="flex items-center justify-between gap-4 px-5 sm:px-6 py-4 sm:py-5 cursor-pointer list-none text-left text-base sm:text-[17px] font-medium text-charcoal">
+            <span>Brauche ich für die Physiotherapie eine ärztliche Verordnung?</span>
+            <i data-lucide="chevron-down" class="w-5 h-5 text-darkMoss shrink-0 transition-transform duration-200 group-open:rotate-180"></i>
+          </summary>
+          <div class="px-5 sm:px-6 pb-5 text-sm sm:text-[15px] text-mutedText leading-relaxed font-light">
+            Ja, für eine physiotherapeutische Behandlung benötigen Sie eine Verordnung (Überweisung) von Ihrer Hausärztin, Ihrem Hausarzt oder einer Fachärztin bzw. einem Facharzt.
+          </div>
+        </details>
+
+        <details class="group rounded-2xl border border-borderMuted bg-cardBg/70 hover:bg-cardBg transition-colors">
+          <summary class="flex items-center justify-between gap-4 px-5 sm:px-6 py-4 sm:py-5 cursor-pointer list-none text-left text-base sm:text-[17px] font-medium text-charcoal">
+            <span>Wie funktioniert die Kostenrückerstattung bei einer Wahltherapeutin?</span>
+            <i data-lucide="chevron-down" class="w-5 h-5 text-darkMoss shrink-0 transition-transform duration-200 group-open:rotate-180"></i>
+          </summary>
+          <div class="px-5 sm:px-6 pb-5 text-sm sm:text-[15px] text-mutedText leading-relaxed font-light">
+            Als Wahltherapeutin aller Kassen (ÖGK, BVAEB, SVS) erhalten Sie nach der Behandlung eine Honorarnote. Diese reichen Sie gemeinsam mit der ärztlichen Verordnung bei Ihrer zuständigen Krankenkasse ein, um den gesetzlichen Kostenzuschuss rückerstattet zu bekommen. Eine private Zusatzversicherung übernimmt häufig den verbleibenden Selbstbehalt.
+          </div>
+        </details>
+
+        <details class="group rounded-2xl border border-borderMuted bg-cardBg/70 hover:bg-cardBg transition-colors">
+          <summary class="flex items-center justify-between gap-4 px-5 sm:px-6 py-4 sm:py-5 cursor-pointer list-none text-left text-base sm:text-[17px] font-medium text-charcoal">
+            <span>Welche Beschwerden werden in der Praxis behandelt?</span>
+            <i data-lucide="chevron-down" class="w-5 h-5 text-darkMoss shrink-0 transition-transform duration-200 group-open:rotate-180"></i>
+          </summary>
+          <div class="px-5 sm:px-6 pb-5 text-sm sm:text-[15px] text-mutedText leading-relaxed font-light">
+            Behandelt werden unter anderem Gelenksbeschwerden, Bewegungseinschränkungen und Haltungsbeschwerden sowie die Rehabilitation nach Verletzungen – jeweils individuell auf Sie abgestimmt, in der Praxis in Fritzens oder beim Hausbesuch.
+          </div>
+        </details>
+
+        <details class="group rounded-2xl border border-borderMuted bg-cardBg/70 hover:bg-cardBg transition-colors">
+          <summary class="flex items-center justify-between gap-4 px-5 sm:px-6 py-4 sm:py-5 cursor-pointer list-none text-left text-base sm:text-[17px] font-medium text-charcoal">
+            <span>Sind auch mobile Hausbesuche in Tirol möglich?</span>
+            <i data-lucide="chevron-down" class="w-5 h-5 text-darkMoss shrink-0 transition-transform duration-200 group-open:rotate-180"></i>
+          </summary>
+          <div class="px-5 sm:px-6 pb-5 text-sm sm:text-[15px] text-mutedText leading-relaxed font-light">
+            Ja, mobile Hausbesuche sind in Fritzens, Wattens, Volders, Baumkirchen, Hall in Tirol, Schwaz und naher Umgebung möglich. Bitte achten Sie darauf, dass der Hausbesuch auf Ihrer ärztlichen Verordnung vermerkt ist.
+          </div>
+        </details>
+
+        <details class="group rounded-2xl border border-borderMuted bg-cardBg/70 hover:bg-cardBg transition-colors">
+          <summary class="flex items-center justify-between gap-4 px-5 sm:px-6 py-4 sm:py-5 cursor-pointer list-none text-left text-base sm:text-[17px] font-medium text-charcoal">
+            <span>Wie erreiche ich die Praxis in Fritzens (Parken &amp; Öffis)?</span>
+            <i data-lucide="chevron-down" class="w-5 h-5 text-darkMoss shrink-0 transition-transform duration-200 group-open:rotate-180"></i>
+          </summary>
+          <div class="px-5 sm:px-6 pb-5 text-sm sm:text-[15px] text-mutedText leading-relaxed font-light">
+            Die Praxis befindet sich im Bichlweg 17b, 6122 Fritzens. Kostenlose Parkplätze stehen direkt vor dem Haus zur Verfügung. Die S-Bahn-Station Fritzens-Wattens (Linie S4) ist nur ca. 5 Gehminuten entfernt mit schnellen Verbindungen nach Hall in Tirol (ca. 8 Min.), Schwaz (ca. 10 Min.) und Innsbruck (ca. 16 Min.).
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+  </main>
 
   <!-- ==================== MINIMAL FOOTER (SIMPEL & OHNE TRENNLINIEN) ==================== -->
   <footer class="bg-cardBg py-12 sm:py-16 text-xs text-mutedText">
