@@ -1,27 +1,18 @@
 # Physiotherapie Berger
 
-> **Kurz mal ehrlich:** Wenn du dir gerade den Quellcode einer Physiotherapie-Website auf GitHub anschaust, sitzt du vermutlich schon wieder wie ein 🦐 vor dem Monitor.
+> **Be honest:** If you're reading the source code of a physiotherapy website on GitHub, you're probably sitting like a 🦐 in front of your monitor right now.
 
-Schultern runter, Nacken lang – und falls `Ctrl + Z` bei deinen Rücken- oder Nackenbeschwerden nicht mehr hilft, übernehmen wir gerne den manuellen Fix. 😉
+Drop your shoulders, unclench your jaw — and if `Ctrl + Z` doesn't fix your back or neck pain anymore, we've got you covered in **Fritzens (Tyrol)** or via **home visits** in Fritzens, Wattens, Hall, Schwaz & nearby. 😉
 
-## Debug-Info für deinen Rücken
-
-| Symptom | Ursache | Fix |
-|---|---|---|
-| `NeckPainException` | 8 Stunden Code-Review | 👉 [Termin anfragen](https://physioberger.at/#kontakt) |
-| `PostureNotFound (404)` | Ergonomie-Stuhl falsch eingestellt | 👉 Praxis in **Fritzens (Tirol)** |
-| `MobilityTimeoutError` | Zu lange nicht vom Schreibtisch aufgestanden | 👉 **Hausbesuche** in Fritzens, Wattens, Hall, Schwaz & Umgebung |
-
-🌐 **Live-Website:** https://physioberger.at/  
-📍 **Praxis:** Bichlweg 17b, 6122 Fritzens (ca. 5 Min. von der S-Bahn Fritzens-Wattens, kostenlose Parkplätze direkt vor der Tür)
+👉 **[Book an appointment](https://physioberger.at/#kontakt)** · 🌐 **[physioberger.at](https://physioberger.at/)**
 
 ---
 
-## Lokale Vorschau
+## Local Preview
 
 ```bash
 node server.js
 ```
 
-Läuft standardmäßig auf `http://localhost:3001` (Port über `PORT=...` anpassbar).  
-Statisch gehostet über **GitHub Pages** (`main` Branch).
+Runs on `http://localhost:3001` by default (override via `PORT=...`).  
+Static site hosted on **GitHub Pages** (`main` branch).
